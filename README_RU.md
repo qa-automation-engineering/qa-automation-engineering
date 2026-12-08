@@ -1,38 +1,28 @@
 # Max B
 
-### QA Automation & Performance Engineer
+### QA Automation / Performance Engineer
 
-Автоматизация на Java, воспроизводимые нагрузочные эксперименты, диагностика SQL и JVM.
+Автоматизирую проверки API и браузерных сценариев, исследую причины задержек и сохраняю результаты так, чтобы эксперимент можно было повторить.
 
 [English](README.md) · [Каталог проектов](https://github.com/qa-automation-engineering/Portfolio) · [Сертификат Selenium](https://testingbot.com/resources/courses/certificates/QWBL3BhovjuV)
 
-## Основные работы
+## Нагрузка и диагностика
 
-| Проект | Задачи | Подтверждённый результат |
+| Проект | Что посмотреть | Подтверждённый результат |
 |---|---|---|
-| **[Banking Performance Lab](https://github.com/qa-automation-engineering/banking-performance-engineering-lab)** | Gatling / JMeter, PostgreSQL, Prometheus / Grafana, SQL-планы и JFR | По три прогона каждой версии: медиана p95 **23 → 10 мс**; 30-минутный soak |
-| **[Avito API Automation](https://github.com/qa-automation-engineering/avito-qa-automation-autumn-2026)** | REST Assured, JUnit 5, независимые данные, Allure | **16 сценариев / 40 исполнений** в полном API-прогоне; успешный hosted CI |
-| **[Banking E2E Automation](https://github.com/qa-automation-engineering/banking-e2e-automation)** | Selenium / Selenide, API, PostgreSQL, Cucumber | **122 уникальных сценария**, **244 исполнения** в Chrome и Edge в hosted CI |
+| **[LoadTrace QA](https://github.com/qa-automation-engineering/loadtrace-qa)** · [интерактивное демо](https://qa-automation-engineering.github.io/loadtrace-qa/) | Приложение на Go: нагрузка API, живые графики, сравнение прогонов, пороги CI и проверка ответов LLM. В браузере открыт записанный пример; [свой прогон](https://github.com/qa-automation-engineering/loadtrace-qa#quick-start) запускается локально. | На встроенном SQLite-стенде при той же нагрузке p99 **3 001 → 122 мс** после устранения очереди пула. [Отчёт](https://github.com/qa-automation-engineering/loadtrace-qa/blob/main/docs/evidence/browser-report.html). |
+| **[Banking Performance Lab](https://github.com/qa-automation-engineering/banking-performance-engineering-lab)** | Синтетический ипотечный API, Gatling/JMeter, SQL-планы, JVM, Prometheus/Grafana. | По три прогона каждой версии: медиана p95 **23 → 10 мс**; 30-минутный soak. [Измерения](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/blob/main/reports/results.json). |
 
-Условия сравнения производительности: локальный стенд, 100 000 заявок, seed 42, 2 сценария/с, три baseline и три optimized прогона. Полная методика и исходные результаты — в проекте.
+## API и браузерные сценарии
 
-## Инженерный подход
+| Проект | Что посмотреть | Подтверждённый результат |
+|---|---|---|
+| **[Banking E2E Automation](https://github.com/qa-automation-engineering/banking-e2e-automation)** | Синтетическое ипотечное приложение: Selenium/Selenide, API, БД и BDD. | **122 уникальных сценария / 244 исполнения** в Chrome и Edge. [CI](https://github.com/qa-automation-engineering/banking-e2e-automation/actions/runs/47761780674). |
+| **[API Access Control & Reliability Lab](https://github.com/qa-automation-engineering/api-access-control-reliability-lab)** | Синтетический сервис: ключи API, изоляция клиентов, параллельные квоты и отказ БД. | **30 методов JUnit, 16 проверок схем, обнаружены 4 из 4 внесённых дефектов**. [Доказательства](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/blob/main/docs/EVIDENCE_INDEX.md). |
+| **[Avito API Automation](https://github.com/qa-automation-engineering/avito-qa-automation-autumn-2026)** | API-вариант публичного тестового задания: REST Assured, JUnit 5, независимые данные. | **16 сценариев / 40 исполнений** в полном API-прогоне. [CI](https://github.com/qa-automation-engineering/avito-qa-automation-autumn-2026/actions/runs/47755396164). |
 
-- Позитивные, негативные, граничные и транзакционные проверки.
-- Воспроизводимые наборы данных и независимые тесты.
-- Диагностика времени ответа по SQL, JVM и ресурсным метрикам.
-- Сохранение версий, исходных результатов и материалов диагностики.
-- Регрессионные проверки в CI и отчёты для разбора ошибок.
+Лабораторные проекты используют синтетические данные. Задание Avito выполнено самостоятельно по открытой постановке; это не клиентский заказ. У каждого проекта есть инструкция запуска, результаты и ограничения.
 
-## Стек
-
-| Направление | Инструменты |
-|---|---|
-| Автоматизация | Java 21, REST Assured, JUnit 5, TestNG, Selenium, Selenide, Cucumber |
-| Нагрузка | Gatling Java DSL, JMeter CLI |
-| Данные и диагностика | PostgreSQL, JDBC, Flyway, EXPLAIN ANALYZE, JFR |
-| Запуск и отчётность | Maven, GitHub Actions, Allure, JaCoCo, Prometheus, Grafana |
-
-В проектах используются синтетические данные. Каждый репозиторий содержит условия запуска, результаты и ограничения.
+**Стек:** Java 21, Go, REST Assured, Selenium, Selenide, JUnit 5, TestNG, Cucumber, Gatling, JMeter, PostgreSQL, Docker, GitHub Actions, Allure, Prometheus и Grafana.
 
 Рассматриваю удалённую работу в QA Automation и Performance Engineering.
