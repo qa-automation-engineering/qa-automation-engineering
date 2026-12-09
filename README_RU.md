@@ -4,7 +4,7 @@
 
 Автоматизирую проверки API и браузерных сценариев, исследую причины задержек и сохраняю результаты так, чтобы эксперимент можно было повторить.
 
-[English](README.md) · [Каталог проектов](https://github.com/qa-automation-engineering/Portfolio) · [Сертификат Selenium](https://testingbot.com/resources/courses/certificates/QWBL3BhovjuV) · [HackerRank](https://www.hackerrank.com/profile/quantai2024)
+[English](README.md) · [Каталог проектов](https://github.com/qa-automation-engineering/Portfolio) · [Сертификат Selenium](https://testingbot.com/resources/courses/certificates/QWBL3BhovjuV) · [HackerRank](https://www.hackerrank.com/profile/quantai2024) · [Резюме HeadHunter](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50)
 
 ## Вклад в открытый код — TestNG
 
