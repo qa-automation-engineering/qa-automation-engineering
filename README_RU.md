@@ -6,11 +6,20 @@
 
 [English](README.md) · [Каталог проектов](https://github.com/qa-automation-engineering/Portfolio) · [Сертификат Selenium](https://testingbot.com/resources/courses/certificates/QWBL3BhovjuV)
 
+## Вклад в открытый код — TestNG
+
+Изменения направлены в [официальный репозиторий TestNG](https://github.com/testng-team/testng). На 9 декабря 2026 года оба PR открыты и ещё не приняты в основную ветку; актуальные проверки и обсуждение доступны по ссылкам.
+
+| Работа | Содержание и результаты |
+|---|---|
+| [PR №3698 — производительность больших тестовых наборов](https://github.com/testng-team/testng/pull/3698) | Java-сценарии от 100 до 100 000 вызовов, три типа нагрузки, 36 измерений; время, память, объём отчётов и воспроизводимый baseline. |
+| [PR №3699 — регрессия сериализации XML](https://github.com/testng-team/testng/pull/3699) | Воспроизведено дублирование выполнения, подготовлено исправление и регрессионные тесты; локально успешно прошли 16 целевых проверок. |
+
 ## Нагрузка и диагностика
 
 | Проект | Что посмотреть | Подтверждённый результат |
 |---|---|---|
-| **[LoadTrace QA](https://github.com/qa-automation-engineering/loadtrace-qa)** · [интерактивное демо](https://qa-automation-engineering.github.io/loadtrace-qa/) | Приложение на Go: нагрузка API, живые графики, сравнение прогонов, пороги CI и проверка ответов LLM. В браузере открыт записанный пример; [свой прогон](https://github.com/qa-automation-engineering/loadtrace-qa#quick-start) запускается локально. | На встроенном SQLite-стенде при той же нагрузке p99 **3 001 → 122 мс** после устранения очереди пула. [Отчёт](https://github.com/qa-automation-engineering/loadtrace-qa/blob/main/docs/evidence/browser-report.html). |
+| **[LoadTrace QA](https://github.com/qa-automation-engineering/loadtrace-qa)** · [интерактивное демо](https://qa-automation-engineering.github.io/loadtrace-qa/) | Сервис на Go и дашборд TypeScript/React: нагрузка API, живые графики, сравнение прогонов, пороги CI и проверка ответов LLM. В браузере открыт записанный пример; [свой прогон](https://github.com/qa-automation-engineering/loadtrace-qa#quick-start) запускается локально. | На встроенном SQLite-стенде при той же нагрузке p99 **3 001 → 122 мс** после устранения очереди пула. [Отчёт](https://github.com/qa-automation-engineering/loadtrace-qa/blob/main/docs/evidence/browser-report.html). |
 | **[Banking Performance Lab](https://github.com/qa-automation-engineering/banking-performance-engineering-lab)** · [релиз](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/releases/latest) | Ипотечный API на Java/Spring Boot, Gatling Java DSL и JMeter; Python — генерация данных, запуск, мониторинг и анализ. SQL-планы, JFR, Prometheus/Grafana. | По три прогона каждой версии: медиана p95 **23 → 10 мс**; 30-минутный soak. [Измерения](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/blob/main/reports/results.json). |
 
 ## API и браузерные сценарии
@@ -30,6 +39,7 @@
 | Java 21 | Тестовые сервисы Spring Boot, автотесты API/UI, интеграционные и нагрузочные сценарии |
 | Python | Управление испытаниями, генерация синтетических данных, обработка результатов, отчётность и автопроверки вспомогательных инструментов |
 | Go | Сервис и инструментарий LoadTrace QA |
+| TypeScript / React | Браузерный дашборд LoadTrace QA |
 | Автоматизация тестирования | REST Assured, Selenium, Selenide, JUnit 5, TestNG, Cucumber |
 | Производительность | Gatling (Java DSL), JMeter, k6, JFR, Prometheus, Grafana |
 | Данные и CI/CD | PostgreSQL, SQLite, Maven, Docker, GitHub Actions, Allure |
