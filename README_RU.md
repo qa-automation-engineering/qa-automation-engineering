@@ -11,18 +11,29 @@
 | Проект | Что посмотреть | Подтверждённый результат |
 |---|---|---|
 | **[LoadTrace QA](https://github.com/qa-automation-engineering/loadtrace-qa)** · [интерактивное демо](https://qa-automation-engineering.github.io/loadtrace-qa/) | Приложение на Go: нагрузка API, живые графики, сравнение прогонов, пороги CI и проверка ответов LLM. В браузере открыт записанный пример; [свой прогон](https://github.com/qa-automation-engineering/loadtrace-qa#quick-start) запускается локально. | На встроенном SQLite-стенде при той же нагрузке p99 **3 001 → 122 мс** после устранения очереди пула. [Отчёт](https://github.com/qa-automation-engineering/loadtrace-qa/blob/main/docs/evidence/browser-report.html). |
-| **[Banking Performance Lab](https://github.com/qa-automation-engineering/banking-performance-engineering-lab)** · [релиз](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/releases/latest) | Синтетический ипотечный API, Gatling/JMeter, SQL-планы, JVM, Prometheus/Grafana. | По три прогона каждой версии: медиана p95 **23 → 10 мс**; 30-минутный soak. [Измерения](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/blob/main/reports/results.json). |
+| **[Banking Performance Lab](https://github.com/qa-automation-engineering/banking-performance-engineering-lab)** · [релиз](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/releases/latest) | Ипотечный API на Java/Spring Boot, Gatling Java DSL и JMeter; Python — генерация данных, запуск, мониторинг и анализ. SQL-планы, JFR, Prometheus/Grafana. | По три прогона каждой версии: медиана p95 **23 → 10 мс**; 30-минутный soak. [Измерения](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/blob/main/reports/results.json). |
 
 ## API и браузерные сценарии
 
 | Проект | Что посмотреть | Подтверждённый результат |
 |---|---|---|
-| **[Banking E2E Automation](https://github.com/qa-automation-engineering/banking-e2e-automation)** · [релиз](https://github.com/qa-automation-engineering/banking-e2e-automation/releases/latest) | Синтетическое ипотечное приложение: Selenium/Selenide, API, БД и BDD. | **122 уникальных сценария / 244 исполнения** в Chrome и Edge. [CI](https://github.com/qa-automation-engineering/banking-e2e-automation/actions/runs/47761780674). |
-| **[API Access Control & Reliability Lab](https://github.com/qa-automation-engineering/api-access-control-reliability-lab)** · [релиз](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/releases/latest) | Синтетический сервис: ключи API, изоляция клиентов, параллельные квоты и отказ БД. | **30 методов JUnit, 16 проверок схем, обнаружены 4 из 4 внесённых дефектов**. [Доказательства](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/blob/main/docs/EVIDENCE_INDEX.md). |
-| **[Avito API Automation](https://github.com/qa-automation-engineering/avito-qa-automation-autumn-2026)** · [релиз](https://github.com/qa-automation-engineering/avito-qa-automation-autumn-2026/releases/latest) | API-вариант публичного тестового задания: REST Assured, JUnit 5, независимые данные. | **16 сценариев / 40 исполнений** в полном API-прогоне. [CI](https://github.com/qa-automation-engineering/avito-qa-automation-autumn-2026/actions/runs/47755396164). |
+| **[Banking E2E Automation](https://github.com/qa-automation-engineering/banking-e2e-automation)** · [релиз](https://github.com/qa-automation-engineering/banking-e2e-automation/releases/latest) | Ипотечное приложение и автотесты на Java: Selenium/Selenide, REST Assured, БД и BDD; Python — управление стендом, дашборд и отчётность. | **122 уникальных сценария / 244 исполнения** в Chrome и Edge. [CI](https://github.com/qa-automation-engineering/banking-e2e-automation/actions/runs/47761780674). |
+| **[API Access Control & Reliability Lab](https://github.com/qa-automation-engineering/api-access-control-reliability-lab)** · [релиз](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/releases/latest) | Синтетический сервис на Java/Spring Boot, проверки JUnit/REST Assured/JMeter; Python — скрипты воспроизведения и проверок. | **30 методов JUnit, 16 проверок схем, обнаружены 4 из 4 внесённых дефектов**. [Доказательства](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/blob/main/docs/EVIDENCE_INDEX.md). |
+| **[Avito API Automation](https://github.com/qa-automation-engineering/avito-qa-automation-autumn-2026)** · [релиз](https://github.com/qa-automation-engineering/avito-qa-automation-autumn-2026/releases/latest) | Java: REST Assured, JUnit 5; Python — запуск, обработка доказательств и регрессионные проверки инструментария. Самостоятельное публичное задание. | **16 сценариев / 40 исполнений** в полном API-прогоне. [CI](https://github.com/qa-automation-engineering/avito-qa-automation-autumn-2026/actions/runs/47755396164). |
 
 Лабораторные проекты используют синтетические данные. Задание Avito выполнено самостоятельно по открытой постановке; это не клиентский заказ. У каждого проекта есть инструкция запуска, результаты и ограничения.
 
-**Стек:** Java 21, Go, REST Assured, Selenium, Selenide, JUnit 5, TestNG, Cucumber, Gatling, JMeter, PostgreSQL, Docker, GitHub Actions, Allure, Prometheus и Grafana.
+## Технологический стек
+
+| Направление | Технологии и назначение |
+|---|---|
+| Java 21 | Тестовые сервисы Spring Boot, автотесты API/UI, интеграционные и нагрузочные сценарии |
+| Python | Управление испытаниями, генерация синтетических данных, обработка результатов, отчётность и автопроверки вспомогательных инструментов |
+| Go | Сервис и инструментарий LoadTrace QA |
+| Автоматизация тестирования | REST Assured, Selenium, Selenide, JUnit 5, TestNG, Cucumber |
+| Производительность | Gatling (Java DSL), JMeter, k6, JFR, Prometheus, Grafana |
+| Данные и CI/CD | PostgreSQL, SQLite, Maven, Docker, GitHub Actions, Allure |
+
+Проекты используют несколько языков. Метка языка GitHub отражает объём учитываемых файлов, а не обязательно язык приложения или основного набора автотестов. Python составляет существенную часть инженерного инструментария лабораторий.
 
 Рассматриваю удалённую работу в QA Automation и Performance Engineering.
