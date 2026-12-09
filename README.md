@@ -4,7 +4,7 @@
 
 I build test automation for APIs and browser journeys, investigate performance bottlenecks, and turn measurements into reproducible evidence.
 
-[Русский](README_RU.md) · [Project catalogue](https://github.com/qa-automation-engineering/Portfolio) · [Selenium credential](https://testingbot.com/resources/courses/certificates/QWBL3BhovjuV) · [HackerRank](https://www.hackerrank.com/profile/quantai2024)
+[Русский](README_RU.md) · [Project catalogue](https://github.com/qa-automation-engineering/Portfolio) · [Selenium credential](https://testingbot.com/resources/courses/certificates/QWBL3BhovjuV) · [HackerRank](https://www.hackerrank.com/profile/quantai2024) · [HeadHunter résumé](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50)
 
 ## Open-source contributions — TestNG
 
