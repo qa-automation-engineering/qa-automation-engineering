@@ -2,43 +2,34 @@
 
 ### Senior QA Automation Engineer (Java / Backend / API) / SDET
 
-Специализируюсь на автоматизации тестирования REST API, распределённых систем и микросервисов на Java. Проектирую тестовые фреймворки, автоматизирую интеграционные и контрактные проверки, разрабатываю собственные инженерные инструменты для сокращения трудозатрат и получения воспроизводимых результатов.
+Автоматизация тестирования REST API, распределённых систем и микросервисов на Java. Проектирую тестовые фреймворки, автоматизирую интеграционные и контрактные проверки, создаю собственные инструменты для сокращения трудозатрат.
 
-[English](README.md) · [Каталог проектов](https://github.com/qa-automation-engineering/Portfolio) · [Резюме HH](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Хабр Карьера](https://career.habr.com/maksb777)
+[English](README.md) · [Портфолио](https://github.com/qa-automation-engineering/Portfolio) · [Резюме HH](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Хабр Карьера](https://career.habr.com/maksb777)
 
-## Основные инженерные проекты
+## Основные проекты
 
-| Проект | Инженерная задача | Результат |
+| Проект | Инженерная задача | Код и результаты |
 |---|---|---|
-| **[OrderFlow — Backend API Quality Platform](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform)** · [дашборд](https://qa-automation-engineering.github.io/OrderFlow-API-Quality-Platform/) | Java 21, Spring Boot, REST, gRPC, Kafka, PostgreSQL, Pact, Testcontainers. Пять микросервисов: транзакции, согласованность данных, асинхронные взаимодействия и восстановление после отказов. | [210 сценариев, 630/630 исполнений, 8/8 внесённых дефектов обнаружено](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform/blob/main/docs/evidence/results.json) · [CI](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform/actions/runs/48614143278) |
-| **[QA TestForge](https://github.com/qa-automation-engineering/qa-testforge)** · [релиз Windows](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) | Собственный локальный инструмент генерации Java-автотестов из поддерживаемых OpenAPI и Postman-описаний на REST Assured с JUnit 5 или TestNG. | Опубликован v0.2.2: импорт, планирование, генерация, сборка, исполнение и отчётность в документированном объёме. |
-| **[API Access Control & Reliability Lab](https://github.com/qa-automation-engineering/api-access-control-reliability-lab)** | Java API: интеграционные проверки, права доступа, изоляция данных, конкурентные операции и надёжность на синтетическом сервисе. | [30 методов JUnit, 16 проверок схем, обнаружены 4 из 4 внесённых дефектов](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/blob/main/docs/EVIDENCE_INDEX.md) |
-| **[Banking Performance Engineering Lab](https://github.com/qa-automation-engineering/banking-performance-engineering-lab)** | Производительность Java API, анализ PostgreSQL, Gatling, JMeter и диагностика JVM. | [Медиана p95: 23 → 10 мс](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/blob/main/reports/results.json), по три прогона каждой версии. |
+| **[OrderFlow](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform)** | Java 21 / Spring Boot; пять микросервисов, REST, gRPC, Kafka, PostgreSQL, Pact и Testcontainers. Транзакции, согласованность данных, контракты и восстановление после сбоев. | [Автотесты](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform/tree/main/tests/src/test/java) · [Архитектура](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform/blob/main/docs/test-architecture.md) · [210 сценариев, 630/630 исполнений, 8/8 внесённых дефектов](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform/blob/main/docs/evidence/results.json) · [CI](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform/actions/runs/48614143278) |
+| **[QA TestForge](https://github.com/qa-automation-engineering/qa-testforge)** | Локальный инструмент генерации Java-автотестов REST Assured из поддерживаемых OpenAPI/Postman-описаний с JUnit 5 или TestNG. | [Исходники](https://github.com/qa-automation-engineering/qa-testforge/tree/main/internal/forge) · [Архитектура](https://github.com/qa-automation-engineering/qa-testforge/blob/main/docs/ARCHITECTURE.md) · [Windows v0.2.2](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) · [CI](https://github.com/qa-automation-engineering/qa-testforge/actions) |
+| **[API Access Control & Reliability Lab](https://github.com/qa-automation-engineering/api-access-control-reliability-lab)** | Интеграционные автотесты Java API: права доступа, изоляция данных, конкурентные операции и надёжность синтетического сервиса. | [Автотесты](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/tree/main/banking-service/src/test/java) · [30 методов JUnit, 16 проверок схем, обнаружены 4/4 внесённых дефекта](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/blob/main/docs/EVIDENCE_INDEX.md) · [CI](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/actions) |
+| **[Banking Performance Lab](https://github.com/qa-automation-engineering/banking-performance-engineering-lab)** | Производительность Java API, Gatling, JMeter, оптимизация SQL и диагностика JVM. | [Сценарии Gatling](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/tree/main/gatling-tests/src/test/java) · [Медиана p95: 23 → 10 мс, по три прогона каждой версии](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/blob/main/reports/results.json) · [CI](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/actions) |
 
-## Почему в проектах используются разные языки
+## Технологии и выбор языков
 
-| Проект | Языки и причины выбора |
-|---|---|
-| **OrderFlow** | **Java 21** — серверная часть, модель бизнес-операций и тестовый фреймворк. Единая JVM-экосистема и строгая типизация упрощают сопровождение бизнес-правил, контрактов и интеграционных проверок. **Python** — обработка результатов и автоматические проверки качества сборки, а не основной язык автотестов. |
-| **QA TestForge** | **Go** — ядро локального приложения, CLI, парсер API-описаний, генератор и встроенный веб-сервер. Такой выбор позволяет распространять инструмент в виде самостоятельного Windows-приложения без установки JVM для генерации кода. **Java 21** — язык создаваемых автотестов (REST Assured, JUnit 5/TestNG); для их сборки и запуска нужны JDK и Maven. HTML/CSS/JavaScript — интерфейс. |
-| **API Access Control & Reliability Lab** | **Java 21 / Spring Boot** — синтетический API и основные интеграционные автотесты JUnit/REST Assured. Общая экосистема позволяет сопровождать бизнес-логику и проверки согласованно. **Python** — воспроизведение экспериментов, дополнительные проверки и обработка результатов. **JMeter** — контролируемые нагрузочные эксперименты. |
-| **Banking Performance Lab** | **Java 21** — серверный API и нагрузочные сценарии Gatling Java DSL, позволяющие исследовать производительность JVM и PostgreSQL. **Python** — генерация данных, управление процессами, мониторинг и анализ измерений. **SQL** — анализ и оптимизация запросов к БД. |
+**Java 21** — основной язык серверных приложений, тестовых фреймворков и API/интеграционных автотестов. Единая JVM-экосистема позволяет использовать строго типизированные модели, Spring Boot, REST Assured, JUnit 5 и TestNG. Kafka, gRPC, PostgreSQL, Pact, OpenAPI и Testcontainers используются для проверок распределённых систем.
 
-Метка языка на GitHub зависит от объёма распознанных файлов, а не от назначения языка. Поэтому у Java-стенда со значительным объёмом вспомогательных скриптов может отображаться Python, а у QA TestForge — Go. Это не меняет основную специализацию: автоматизация тестирования Backend/API на Java.
+**Go** — язык самого приложения QA TestForge: парсер, генератор, CLI и локальный веб-сервер поставляются как самостоятельный исполняемый файл. Генерируемые автотесты написаны на Java, а не Go.
 
-## Техническая специализация
+**Python** — подготовка тестовых данных, управление стендами, автоматические проверки результатов и отчётность. **SQL** — проверка данных и анализ запросов. Метка GitHub зависит от объёма распознанных файлов, поэтому у Java-стенда с большим объёмом вспомогательного инструментария может отображаться Python.
 
-- **Backend-автоматизация:** Java 21, Spring Boot, REST Assured, JUnit 5, TestNG, Maven.
-- **Распределённые системы:** Kafka, PostgreSQL, gRPC, согласованность данных, идемпотентность и интеграционные проверки.
-- **Тестовая инфраструктура:** Testcontainers, Docker, Pact, OpenAPI, CI/CD, воспроизводимые результаты.
-- **Продвинутые методы:** Stateful Model-Based Testing, Property-Based Testing, jqwik и Toxiproxy — направление отдельного демонстрационного проекта, который ещё не опубликован.
-- **Собственные инженерные инструменты:** генерация автотестов, подготовка данных, диагностика и отчётность; Python и Go для вспомогательной автоматизации.
+[Матрица компетенций и подтверждений](https://github.com/qa-automation-engineering/Portfolio/blob/main/skills/evidence-matrix.md)
 
 ## Вклад в открытый код
 
-Изменения направлены в официальный TestNG. На 11 декабря 2026 года оба PR открыты и ещё не приняты.
+[TestNG PR №3698](https://github.com/testng-team/testng/pull/3698) — воспроизводимые измерения больших наборов тестов.  
+[TestNG PR №3699](https://github.com/testng-team/testng/pull/3699) — исправление регрессии сериализации XML и тесты.
 
-- [PR №3698](https://github.com/testng-team/testng/pull/3698) — воспроизводимые измерения производительности больших наборов тестов.
-- [PR №3699](https://github.com/testng-team/testng/pull/3699) — исправление регрессии сериализации XML и тесты.
+На 11 декабря 2026 года оба PR открыты и ещё не приняты.
 
-Стенды используют синтетические данные и контролируемые окружения. Результаты привязаны к проверенным версиям кода. Это портфолио инженерных проектов, а не утверждение о внедрении в промышленную эксплуатацию или работе по коммерческому контракту.
+Результаты относятся к контролируемым лабораторным прогонам на синтетических данных, а не промышленным внедрениям или коммерческим контрактам. Код OrderFlow и результаты CI опубликованы; релиз v0.1.0 пока в черновике.
