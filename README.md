@@ -1,37 +1,27 @@
 # Max B
 
-### Senior QA Automation Engineer · Backend / API · Java
+**Senior QA Automation Engineer / SDET · Java · Backend & API**
 
-I build automated checks for backend APIs, service contracts and distributed business workflows. My projects cover transactional consistency, asynchronous events, failure recovery and performance diagnosis.
+I build automated tests for Java backends and distributed systems. My focus is API contracts, business invariants, data consistency, and recovery after failures.
 
-**Core stack:** Java 21, Spring Boot, REST Assured, JUnit 5, TestNG, PostgreSQL, Kafka, gRPC, Testcontainers and GitHub Actions. Go and Python support engineering tools and experiment automation.
+[Русский](README_RU.md) · [Portfolio](https://github.com/qa-automation-engineering/Portfolio) · [HeadHunter](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Habr Career](https://career.habr.com/maksb777)
 
-[Русский](README_RU.md) · [HeadHunter](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Habr Career](https://career.habr.com/maksb777)
+## Featured projects
 
-## Flagship project · ReleaseGate
+### ReleaseGate — backend release verification
 
-**Release verification for distributed Java backends.** ReleaseGate compares a baseline and candidate, checks business invariants against HTTP, PostgreSQL and Kafka, and applies a separately confirmed k6 performance budget.
+Compares a candidate build with a known-good baseline. It checks business rules against HTTP, PostgreSQL and Kafka, measures performance with k6, and records a release decision with reproducible evidence. The download includes two sample applications, a browser workspace and a CLI.
 
-- **Functional evidence:** 32 comparisons across two applications. Clean controls passed and deliberately faulty versions were blocked. A reduced banking scenario reproduced the same failure on fresh infrastructure.
-- **Performance evidence:** a controlled latency breach was confirmed in a second run. Baseline p99 was 87.77 ms and the delayed candidate reached 1,292.79 ms against a 650 ms budget.
-- **Delivery:** the complete acceptance suite passed from a single clean Linux installation. The download includes a local workspace, CLI and reproducible setup.
+[Product guide](https://github.com/qa-automation-engineering/modelforge-qa/tree/releasegate-integration/releasegate) · [Download 1.0.0](https://github.com/qa-automation-engineering/modelforge-qa/releases/tag/releasegate-v1.0.0) · [Acceptance run](https://github.com/qa-automation-engineering/modelforge-qa/actions/runs/48980583298)
 
-[Product and architecture](https://github.com/qa-automation-engineering/modelforge-qa/tree/releasegate-integration/releasegate) · [Download ReleaseGate 1.0.0](https://github.com/qa-automation-engineering/modelforge-qa/releases/tag/releasegate-v1.0.0) · [Full acceptance](https://github.com/qa-automation-engineering/modelforge-qa/actions/runs/48980583298)
+### QA TestForge — Java API test generator
 
-## Independent projects
+Turns supported OpenAPI and Postman definitions into reviewable Java REST Assured tests for JUnit 5 or TestNG. You can review the plan, export a Maven project and run it against a test API. The generator runs locally on Windows.
 
-| Project | Engineering result | Review |
-| --- | --- | --- |
-| **[QA TestForge](https://github.com/qa-automation-engineering/qa-testforge)** | Generates Java REST Assured contract tests from supported OpenAPI/Postman definitions, with JUnit 5 or TestNG. The local generator is written in Go. | [Windows release 0.2.2](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) · [Architecture](https://github.com/qa-automation-engineering/qa-testforge/blob/main/docs/ARCHITECTURE.md) |
-| **[API Guard](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/README.md)** | Tests API access policies, request limits, and recovery after a database outage. Java, PostgreSQL, JMeter. | [Verification results](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/verification.json) |
+[Product guide](https://github.com/qa-automation-engineering/qa-testforge) · [Download 0.2.2](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) · [CI results](https://github.com/qa-automation-engineering/qa-testforge/actions/runs/48710582085)
 
-## Technical writing
+### API Guard — API access and reliability testing
 
-[Кнопка, которую нажали дважды](https://habr.com/ru/articles/1118598/) — a Russian-language walkthrough of diagnosing connection-pool contention with k6 and LoadTrace QA, then checking the hypothesis with a second run.
+Shows how to test customer data isolation, API key lifecycle, concurrent rate limits and database outage recovery in a Spring Boot and PostgreSQL service. The case study documents the JUnit, OpenAPI and JMeter checks and their results.
 
-## Open-source contributions
-
-- [TestNG #3698](https://github.com/testng-team/testng/pull/3698): reproducible large-suite performance benchmarks — open.
-- [TestNG #3699](https://github.com/testng-team/testng/pull/3699): preserve CLI selection when a suite is serialized and read back — open.
-
-Project measurements use controlled test environments and synthetic data; each report identifies its tested revision.
+[Case study](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/README.md) · [Verification data](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/verification.json)
