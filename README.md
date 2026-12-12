@@ -18,11 +18,12 @@ I build automated checks for backend APIs, service contracts and distributed bus
 
 [Product and architecture](https://github.com/qa-automation-engineering/modelforge-qa/tree/releasegate-integration/releasegate) · [Download ReleaseGate 1.0.0](https://github.com/qa-automation-engineering/modelforge-qa/releases/tag/releasegate-v1.0.0) · [Full acceptance](https://github.com/qa-automation-engineering/modelforge-qa/actions/runs/48980583298)
 
-## Independent tool
+## Independent projects
 
 | Project | Engineering result | Review |
 | --- | --- | --- |
 | **[QA TestForge](https://github.com/qa-automation-engineering/qa-testforge)** | Generates Java REST Assured contract tests from supported OpenAPI/Postman definitions, with JUnit 5 or TestNG. The local generator is written in Go. | [Windows release 0.2.2](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) · [Architecture](https://github.com/qa-automation-engineering/qa-testforge/blob/main/docs/ARCHITECTURE.md) |
+| **[API Guard](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/README.md)** | Tests API access policies, request limits, and recovery after a database outage. Java, PostgreSQL, JMeter. | [Verification results](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/verification.json) |
 
 ## Technical writing
 
