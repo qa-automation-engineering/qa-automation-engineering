@@ -18,11 +18,12 @@
 
 [Описание и архитектура](https://github.com/qa-automation-engineering/modelforge-qa/blob/releasegate-integration/releasegate/README_RU.md) · [Скачать ReleaseGate 1.0.0](https://github.com/qa-automation-engineering/modelforge-qa/releases/tag/releasegate-v1.0.0) · [Полная приёмка](https://github.com/qa-automation-engineering/modelforge-qa/actions/runs/48980583298)
 
-## Самостоятельный инструмент
+## Самостоятельные проекты
 
 | Проект | Инженерный результат | Что посмотреть |
 | --- | --- | --- |
 | **[QA TestForge](https://github.com/qa-automation-engineering/qa-testforge)** | Генерирует Java-тесты контрактов REST Assured из поддерживаемых OpenAPI/Postman-описаний с JUnit 5 или TestNG. Локальный генератор написан на Go. | [Windows-релиз 0.2.2](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) · [Архитектура](https://github.com/qa-automation-engineering/qa-testforge/blob/main/docs/ARCHITECTURE.md) |
+| **[API Guard](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/README_RU.md)** | Проверки прав доступа, лимитов запросов и восстановления API после сбоя. Java, PostgreSQL, JMeter. | [Результаты проверок](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/verification.json) |
 
 ## Технические публикации
 
