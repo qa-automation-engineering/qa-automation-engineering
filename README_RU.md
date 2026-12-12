@@ -1,37 +1,27 @@
 # Max B
 
-### Senior QA Automation Engineer · Backend / API · Java
+**Senior QA Automation Engineer / SDET · Java · Backend и API**
 
-Разрабатываю автоматизированные проверки backend API, контрактов сервисов и распределённых бизнес-сценариев. Основные задачи в проектах — согласованность транзакций, асинхронные события, восстановление после сбоев и диагностика производительности.
+Разрабатываю автотесты для Java-бэкендов и распределённых систем. Основные задачи — проверка API-контрактов, бизнес-правил, согласованности данных и восстановления после сбоев.
 
-**Основной стек:** Java 21, Spring Boot, REST Assured, JUnit 5, TestNG, PostgreSQL, Kafka, gRPC, Testcontainers и GitHub Actions. Go и Python использую для инженерных инструментов и автоматизации экспериментов.
+[English](README.md) · [Портфолио](https://github.com/qa-automation-engineering/Portfolio/blob/main/README_RU.md) · [HeadHunter](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Хабр Карьера](https://career.habr.com/maksb777)
 
-[English](README.md) · [Резюме HH](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Хабр Карьера](https://career.habr.com/maksb777)
+## Проекты
 
-## Флагманский проект · ReleaseGate
+### ReleaseGate — проверка бэкенда перед релизом
 
-**Проверка релизов распределённых Java-бэкендов.** ReleaseGate сравнивает эталон и кандидата, проверяет бизнес-правила по HTTP, PostgreSQL и Kafka и отдельно подтверждает выполнение порогов производительности через k6.
+Сравнивает новую версию с эталоном. Проверяет бизнес-правила по HTTP, PostgreSQL и Kafka, измеряет задержки через k6 и формирует решение о допуске с воспроизводимыми результатами. В комплекте два демоприложения, локальный интерфейс и CLI.
 
-- **Функциональные проверки:** 32 сравнения на двух приложениях. Исправные версии допущены, версии с известными дефектами заблокированы. Сокращённый банковский сценарий повторил дефект на свежем окружении.
-- **Нагрузка:** контролируемое превышение задержки подтверждено повтором. p99 эталона составил 87,77 мс, кандидата с задержкой — 1 292,79 мс при бюджете 650 мс.
-- **Поставка:** весь стенд прошёл приёмку из одной чистой установки на Linux. В выпуске есть локальный интерфейс, CLI и инструкция.
+[Описание и запуск](https://github.com/qa-automation-engineering/modelforge-qa/blob/releasegate-integration/releasegate/README_RU.md) · [Скачать 1.0.0](https://github.com/qa-automation-engineering/modelforge-qa/releases/tag/releasegate-v1.0.0) · [Результаты приёмки](https://github.com/qa-automation-engineering/modelforge-qa/actions/runs/48980583298)
 
-[Описание и архитектура](https://github.com/qa-automation-engineering/modelforge-qa/blob/releasegate-integration/releasegate/README_RU.md) · [Скачать ReleaseGate 1.0.0](https://github.com/qa-automation-engineering/modelforge-qa/releases/tag/releasegate-v1.0.0) · [Полная приёмка](https://github.com/qa-automation-engineering/modelforge-qa/actions/runs/48980583298)
+### QA TestForge — генератор Java-тестов для API
 
-## Самостоятельные проекты
+Создаёт тесты REST Assured для JUnit 5 или TestNG по поддерживаемым описаниям OpenAPI и Postman. Можно проверить план, открыть сгенерированный Maven-проект и запустить тесты на стенде. Генератор работает локально на Windows.
 
-| Проект | Инженерный результат | Что посмотреть |
-| --- | --- | --- |
-| **[QA TestForge](https://github.com/qa-automation-engineering/qa-testforge)** | Генерирует Java-тесты контрактов REST Assured из поддерживаемых OpenAPI/Postman-описаний с JUnit 5 или TestNG. Локальный генератор написан на Go. | [Windows-релиз 0.2.2](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) · [Архитектура](https://github.com/qa-automation-engineering/qa-testforge/blob/main/docs/ARCHITECTURE.md) |
-| **[API Guard](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/README_RU.md)** | Проверки прав доступа, лимитов запросов и восстановления API после сбоя. Java, PostgreSQL, JMeter. | [Результаты проверок](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/verification.json) |
+[Описание и запуск](https://github.com/qa-automation-engineering/qa-testforge/blob/main/README_RU.md) · [Скачать 0.2.2](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) · [Результаты CI](https://github.com/qa-automation-engineering/qa-testforge/actions/runs/48710582085)
 
-## Технические публикации
+### API Guard — проверка доступа и надёжности API
 
-[Кнопка, которую нажали дважды](https://habr.com/ru/articles/1118598/) — разбор ожидания свободного места в пуле: измерения k6, диагностика в LoadTrace QA и повторный прогон для проверки гипотезы.
+Показывает, как проверить изоляцию данных клиентов, жизненный цикл API-ключей, лимиты параллельных запросов и восстановление Spring Boot-сервиса после отключения PostgreSQL. В кейсе описаны проверки JUnit, OpenAPI и JMeter и опубликованы результаты.
 
-## Вклад в открытый код
-
-- [TestNG №3698](https://github.com/testng-team/testng/pull/3698): воспроизводимые измерения производительности больших наборов тестов — PR открыт.
-- [TestNG №3699](https://github.com/testng-team/testng/pull/3699): сохранение CLI-фильтров при записи и повторном чтении XML-набора тестов — PR открыт.
-
-Измерения выполнены в контролируемых тестовых средах на синтетических данных. В отчётах указаны проверенные версии кода.
+[Описание кейса](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/README_RU.md) · [Результаты проверок](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/verification.json)
