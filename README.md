@@ -26,6 +26,10 @@ I build automated checks for backend APIs, service contracts and distributed bus
 
 The overview is a static website. Test execution runs in the local application.
 
+## Technical writing
+
+[Кнопка, которую нажали дважды](https://habr.com/ru/articles/1118598/) — a Russian-language walkthrough of diagnosing connection-pool contention with k6 and LoadTrace QA, then checking the hypothesis with a second run.
+
 ## Open-source contributions
 
 - [TestNG #3698](https://github.com/testng-team/testng/pull/3698): reproducible large-suite performance benchmarks — open.
