@@ -16,7 +16,7 @@
 - **Нагрузка:** контролируемое превышение задержки подтверждено повтором. p99 эталона составил 87,77 мс, кандидата с задержкой — 1 292,79 мс при бюджете 650 мс.
 - **Поставка:** весь стенд прошёл приёмку из одной чистой установки на Linux. В выпуске есть локальный интерфейс, CLI и инструкция.
 
-[Описание и архитектура](https://github.com/qa-automation-engineering/modelforge-qa/tree/releasegate-integration/releasegate/README_RU.md) · [Скачать ReleaseGate 1.0.0](https://github.com/qa-automation-engineering/modelforge-qa/releases/tag/releasegate-v1.0.0) · [Полная приёмка](https://github.com/qa-automation-engineering/modelforge-qa/actions/runs/48980583298)
+[Описание и архитектура](https://github.com/qa-automation-engineering/modelforge-qa/blob/releasegate-integration/releasegate/README_RU.md) · [Скачать ReleaseGate 1.0.0](https://github.com/qa-automation-engineering/modelforge-qa/releases/tag/releasegate-v1.0.0) · [Полная приёмка](https://github.com/qa-automation-engineering/modelforge-qa/actions/runs/48980583298)
 
 ## Компоненты и другие инженерные работы
 
