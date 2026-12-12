@@ -6,7 +6,7 @@
 
 **Основной стек:** Java 21, Spring Boot, REST Assured, JUnit 5, TestNG, PostgreSQL, Kafka, gRPC, Testcontainers и GitHub Actions. Go и Python использую для инженерных инструментов и автоматизации экспериментов.
 
-[English](README.md) · [Инженерное портфолио](https://github.com/qa-automation-engineering/Portfolio) · [Резюме HH](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Хабр Карьера](https://career.habr.com/maksb777)
+[English](README.md) · [Резюме HH](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Хабр Карьера](https://career.habr.com/maksb777)
 
 ## Основные проекты
 
@@ -18,7 +18,13 @@
 | **[LoadTrace QA](https://github.com/qa-automation-engineering/loadtrace-qa)** | Выполняет нагрузочные сценарии k6, сопоставляет графики задержек и ошибок, сравнивает версии и проверяет пороги производительности в CI. Go, React, SQLite. | [Релиз](https://github.com/qa-automation-engineering/loadtrace-qa/releases/latest) · [Результаты измерений](https://github.com/qa-automation-engineering/loadtrace-qa/blob/main/docs/validation.md) |
 | **[QA TestForge](https://github.com/qa-automation-engineering/qa-testforge)** | Генерирует Java-тесты контрактов REST Assured из поддерживаемых OpenAPI/Postman-описаний с JUnit 5 или TestNG. Локальный генератор написан на Go. | [Windows-релиз 0.2.2](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) · [Архитектура](https://github.com/qa-automation-engineering/qa-testforge/blob/main/docs/ARCHITECTURE.md) |
 
-[Дополнительные кейсы по API, браузерам и производительности](https://github.com/qa-automation-engineering/Portfolio) · [Компетенции, исходный код и результаты проверок](https://github.com/qa-automation-engineering/Portfolio/blob/main/skills/evidence-matrix.md)
+## Интерфейс CausalQA
+
+[![Рабочий интерфейс CausalQA — реальный скриншот приложения](https://raw.githubusercontent.com/qa-automation-engineering/CausalQA/main/docs/images/workspace.png)](https://github.com/qa-automation-engineering/CausalQA)
+
+[Обзор продукта](https://qa-automation-engineering.github.io/CausalQA/) · [Скачать и запустить локально](https://github.com/qa-automation-engineering/CausalQA/releases/tag/v1.0.0) · [Результаты проверки в браузере](https://github.com/qa-automation-engineering/CausalQA/blob/main/docs/images/browser-summary.json)
+
+Обзор размещён на статическом сайте. Проверки выполняются в локальном приложении.
 
 ## Вклад в открытый код
 

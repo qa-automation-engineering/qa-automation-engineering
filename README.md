@@ -6,7 +6,7 @@ I build automated checks for backend APIs, service contracts and distributed bus
 
 **Core stack:** Java 21, Spring Boot, REST Assured, JUnit 5, TestNG, PostgreSQL, Kafka, gRPC, Testcontainers and GitHub Actions. Go and Python support engineering tools and experiment automation.
 
-[Русский](README_RU.md) · [Engineering portfolio](https://github.com/qa-automation-engineering/Portfolio) · [HeadHunter](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Habr Career](https://career.habr.com/maksb777)
+[Русский](README_RU.md) · [HeadHunter](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Habr Career](https://career.habr.com/maksb777)
 
 ## Selected projects
 
@@ -18,7 +18,13 @@ I build automated checks for backend APIs, service contracts and distributed bus
 | **[LoadTrace QA](https://github.com/qa-automation-engineering/loadtrace-qa)** | Runs k6 workloads, correlates latency and error charts, compares a baseline and candidate, and applies CI performance budgets. Go, React, SQLite. | [Release](https://github.com/qa-automation-engineering/loadtrace-qa/releases/latest) · [Measurements](https://github.com/qa-automation-engineering/loadtrace-qa/blob/main/docs/validation.md) |
 | **[QA TestForge](https://github.com/qa-automation-engineering/qa-testforge)** | Generates Java REST Assured contract tests from supported OpenAPI/Postman definitions, with JUnit 5 or TestNG. The local generator is written in Go. | [Windows release 0.2.2](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) · [Architecture](https://github.com/qa-automation-engineering/qa-testforge/blob/main/docs/ARCHITECTURE.md) |
 
-[Additional API, browser and performance cases](https://github.com/qa-automation-engineering/Portfolio) · [Skills mapped to source and evidence](https://github.com/qa-automation-engineering/Portfolio/blob/main/skills/evidence-matrix.md)
+## CausalQA workspace
+
+[![CausalQA workspace — actual application screenshot](https://raw.githubusercontent.com/qa-automation-engineering/CausalQA/main/docs/images/workspace.png)](https://github.com/qa-automation-engineering/CausalQA)
+
+[Product overview](https://qa-automation-engineering.github.io/CausalQA/) · [Download and run locally](https://github.com/qa-automation-engineering/CausalQA/releases/tag/v1.0.0) · [Verified browser run](https://github.com/qa-automation-engineering/CausalQA/blob/main/docs/images/browser-summary.json)
+
+The overview is a static website. Test execution runs in the local application.
 
 ## Open-source contributions
 
