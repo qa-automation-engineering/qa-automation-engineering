@@ -6,6 +6,10 @@ I build automated tests for Java backends and distributed systems. My focus is A
 
 [Русский](README_RU.md) · [Portfolio](https://github.com/qa-automation-engineering/Portfolio) · [HeadHunter](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Habr Career](https://career.habr.com/maksb777)
 
+## Open source
+
+**TestNG · Two merged contributions.** Fixed CLI test selection across XML export and reload ([#3699](https://github.com/testng-team/testng/pull/3699)) and added reproducible performance benchmarks for up to 100,000 test invocations ([#3698](https://github.com/testng-team/testng/pull/3698)).
+
 ## Featured projects
 
 ### ReleaseGate — backend release verification
