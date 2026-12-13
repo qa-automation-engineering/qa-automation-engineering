@@ -31,6 +31,8 @@
 - [#3699](https://github.com/testng-team/testng/pull/3699): сохранение CLI-фильтров выбора тестов при экспорте и повторной загрузке XML-набора.
 - [#3698](https://github.com/testng-team/testng/pull/3698): воспроизводимые измерения производительности на нагрузке до 100 000 вызовов тестов.
 
+**REST Assured — исправление отправлено на рассмотрение:** [#2093](https://github.com/rest-assured/rest-assured/pull/2093) — устранение потери cookies и состояния сессии при цепочках HTTP-редиректов в `CookieFilter` и `SessionFilter`, включая аутентификацию через форму.
+
 ## Публикация и демо
 
 [Статья на Хабре: диагностика очереди соединений API](https://habr.com/ru/articles/1118598/) · [Интерактивный стенд LoadTrace](https://qa-automation-engineering.github.io/loadtrace-qa/)
