@@ -33,6 +33,8 @@
 
 **REST Assured — исправление отправлено на рассмотрение:** [#2093](https://github.com/rest-assured/rest-assured/pull/2093) — устранение потери cookies и состояния сессии при цепочках HTTP-редиректов в `CookieFilter` и `SessionFilter`, включая аутентификацию через форму.
 
+**WireMock — исправление отправлено на рассмотрение:** [#3723](https://github.com/wiremock/wiremock/pull/3723) — сохранение исходного URL запроса в метаданных записи для пользовательских хранилищ маппингов, с регрессионными тестами и [документацией](https://github.com/wiremock/wiremock.org/pull/434).
+
 ## Публикация и демо
 
 [Статья на Хабре: диагностика очереди соединений API](https://habr.com/ru/articles/1118598/) · [Интерактивный стенд LoadTrace](https://qa-automation-engineering.github.io/loadtrace-qa/)
