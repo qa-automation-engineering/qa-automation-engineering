@@ -18,6 +18,12 @@ Compares a candidate build with a known-good baseline. It checks business rules 
 
 [Product guide](https://github.com/qa-automation-engineering/modelforge-qa/tree/releasegate-integration/releasegate) · [Download 1.0.0](https://github.com/qa-automation-engineering/modelforge-qa/releases/tag/releasegate-v1.0.0) · [Acceptance run](https://github.com/qa-automation-engineering/modelforge-qa/actions/runs/48980583298)
 
+### Aether — turn Java service failures into JUnit tests
+
+Aether finds a sequence of actions that breaks a service rule, reduces it, and exports a regression test as a standalone Maven project. One example catches a document title lost after a restart. Another catches a catalog API returning a title in the wrong Unicode normalization form. Exported on Linux and run on Windows, the tests caught the defects in all 40 runs of the original versions and passed all 40 runs of the fixes.
+
+[Project and quick start](https://github.com/qa-automation-engineering/Aether) · [Release 0.3.0](https://github.com/qa-automation-engineering/Aether/releases/tag/v0.3.0)
+
 ### QA TestForge — Java API test generator
 
 Turns supported OpenAPI and Postman definitions into reviewable Java REST Assured tests for JUnit 5 or TestNG. You can review the plan, export a Maven project and run it against a test API. The generator runs locally on Windows.
@@ -29,3 +35,9 @@ Turns supported OpenAPI and Postman definitions into reviewable Java REST Assure
 Shows how to test customer data isolation, API key lifecycle, concurrent rate limits and database outage recovery in a Spring Boot and PostgreSQL service. The case study documents the JUnit, OpenAPI and JMeter checks and their results.
 
 [Case study](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/README.md) · [Verification data](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/verification.json)
+
+## Article and interactive demo
+
+My Habr article examines how waiting for a connection affects API latency. The LoadTrace QA demo lets you compare two recorded k6 runs and inspect individual requests in a selected second.
+
+[Read the article in Russian](https://habr.com/ru/articles/1118598/) · [Open the demo](https://qa-automation-engineering.github.io/loadtrace-qa/)
