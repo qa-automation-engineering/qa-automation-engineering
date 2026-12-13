@@ -18,6 +18,12 @@
 
 [Описание и запуск](https://github.com/qa-automation-engineering/modelforge-qa/blob/releasegate-integration/releasegate/README_RU.md) · [Скачать 1.0.0](https://github.com/qa-automation-engineering/modelforge-qa/releases/tag/releasegate-v1.0.0) · [Результаты приёмки](https://github.com/qa-automation-engineering/modelforge-qa/actions/runs/48980583298)
 
+### Aether — регрессионные тесты Java-сервисов
+
+Aether находит последовательность действий, при которой сервис нарушает заданное правило, сокращает её и экспортирует тест в отдельный Maven-проект. Один пример воспроизводит потерю заголовка документа после перезапуска, другой — возврат названия каталога в неверной форме Unicode. При переносе с Linux на Windows тесты выявили дефекты во всех 40 запусках исходных версий и прошли все 40 запусков исправленных.
+
+[Описание и запуск](https://github.com/qa-automation-engineering/Aether) · [Релиз 0.3.0](https://github.com/qa-automation-engineering/Aether/releases/tag/v0.3.0)
+
 ### QA TestForge — генератор Java-тестов для API
 
 Создаёт тесты REST Assured для JUnit 5 или TestNG по поддерживаемым описаниям OpenAPI и Postman. Можно проверить план, открыть сгенерированный Maven-проект и запустить тесты на стенде. Генератор работает локально на Windows.
@@ -29,3 +35,9 @@
 Показывает, как проверить изоляцию данных клиентов, жизненный цикл API-ключей, лимиты параллельных запросов и восстановление Spring Boot-сервиса после отключения PostgreSQL. В кейсе описаны проверки JUnit, OpenAPI и JMeter и опубликованы результаты.
 
 [Описание кейса](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/README_RU.md) · [Результаты проверок](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/verification.json)
+
+## Статья и демостенд
+
+В статье «Кнопка, которую нажали дважды» разбираю, как отличить ожидание свободного соединения от времени работы с БД. На стенде LoadTrace QA можно сравнить два прогона k6 и посмотреть запросы за выбранную секунду.
+
+[Статья на Хабре](https://habr.com/ru/articles/1118598/) · [Открыть стенд](https://qa-automation-engineering.github.io/loadtrace-qa/)
