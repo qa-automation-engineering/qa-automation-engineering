@@ -31,8 +31,6 @@
 - [#3699](https://github.com/testng-team/testng/pull/3699): сохранение CLI-фильтров выбора тестов при экспорте и повторной загрузке XML-набора.
 - [#3698](https://github.com/testng-team/testng/pull/3698): воспроизводимые измерения производительности на нагрузке до 100 000 вызовов тестов.
 
-## Инженерные кейсы
-
-[Проверка доступа и восстановления API · Поведение circuit breaker в WebFlux](https://github.com/qa-automation-engineering/Portfolio/blob/main/README_RU.md)
+## Публикация и демо
 
 [Статья на Хабре: диагностика очереди соединений API](https://habr.com/ru/articles/1118598/) · [Интерактивный стенд LoadTrace](https://qa-automation-engineering.github.io/loadtrace-qa/)
