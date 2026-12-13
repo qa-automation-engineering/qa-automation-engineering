@@ -1,53 +1,38 @@
 # Max B
 
-**Senior QA Automation Engineer / SDET · Java · Backend / API**
+**Senior QA Automation Engineer / SDET · Java · Backend & API**
 
-I build automated tests for Java backends and distributed systems. My focus is API contracts, business invariants, data consistency, and recovery after failures.
+I build automated tests and tools for Java backends: API contracts, distributed workflows, data consistency, failure recovery and performance.
 
-[Русский](README_RU.md) · [Portfolio](https://github.com/qa-automation-engineering/Portfolio) · [HeadHunter](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Habr Career](https://career.habr.com/maksb777)
+[Русский](README_RU.md) · [HeadHunter](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Habr Career](https://career.habr.com/maksb777)
 
-## Core stack
+## Stack
 
-| Area | Tools |
+**Java 21 · REST Assured · JUnit 5 · TestNG · Spring Boot · PostgreSQL · Kafka**
+
+Contract and integration testing: **OpenAPI, Pact, Testcontainers, WireMock, Awaitility**. Performance: **k6, JMeter**. Build and delivery: **Maven, Docker, GitHub Actions**. Go and Python support QA tooling and test orchestration.
+
+## Selected projects
+
+| Project | What it does |
 | --- | --- |
-| Backend and API automation | Java 21, REST Assured, JUnit 5, TestNG, OpenAPI |
-| Integration and reliability | Spring Boot, PostgreSQL, Kafka |
-| Performance testing | k6, JMeter |
-| Build and CI | Maven, GitHub Actions |
-| QA tooling | Go for portable tools; Python for orchestration and reports |
+| **[ReleaseGate](https://github.com/qa-automation-engineering/modelforge-qa)** | Compares backend releases using HTTP, PostgreSQL and Kafka evidence, checks business invariants and confirms performance regressions with k6. |
+| **[OrderFlow](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform)** | Tests orders, payments, inventory and recovery across five Spring Boot services, with API, contract and event-driven checks. |
+| **[Aether](https://github.com/qa-automation-engineering/Aether)** | Finds and reduces Java service failures, then exports standalone JUnit 5 regression tests. |
+| **[QA TestForge](https://github.com/qa-automation-engineering/qa-testforge)** | Generates Java REST Assured tests for JUnit 5 or TestNG from OpenAPI and Postman definitions. |
+| **[LoadTrace QA](https://github.com/qa-automation-engineering/loadtrace-qa)** | Runs API workloads with k6, compares latency and errors, and produces interactive diagnostic reports. |
 
-## Featured projects
+Each repository includes its scope, setup instructions and verification results.
 
-### ReleaseGate — backend release verification
+## Open-source contributions
 
-Compares a candidate build with a known-good baseline. It checks business rules against HTTP, PostgreSQL and Kafka, measures performance with k6, and records a release decision with reproducible evidence. The download includes two sample applications, a browser workspace and a CLI.
+Two contributions merged into **TestNG**:
 
-[Product guide](https://github.com/qa-automation-engineering/modelforge-qa/tree/releasegate-integration/releasegate) · [Download 1.0.0](https://github.com/qa-automation-engineering/modelforge-qa/releases/tag/releasegate-v1.0.0) · [Acceptance run](https://github.com/qa-automation-engineering/modelforge-qa/actions/runs/48980583298)
+- [#3699](https://github.com/testng-team/testng/pull/3699): preserve CLI test selection when suites are exported to XML and reloaded.
+- [#3698](https://github.com/testng-team/testng/pull/3698): reproducible performance benchmarks for up to 100,000 test invocations.
 
-### Aether — turn Java service failures into JUnit tests
+## Engineering case studies
 
-Finds and reduces a sequence of actions that breaks a Java service rule, then exports a standalone JUnit 5 / Maven regression test. Examples cover persistence after restart and Unicode normalization in API responses. The published acceptance results cover 40 runs against defective versions and 40 against fixes.
+[API access and recovery testing · WebFlux circuit-breaker behavior](https://github.com/qa-automation-engineering/Portfolio)
 
-[Project and quick start](https://github.com/qa-automation-engineering/Aether) · [Release 0.3.0](https://github.com/qa-automation-engineering/Aether/releases/tag/v0.3.0)
-
-### QA TestForge — Java API test generator
-
-Turns supported OpenAPI and Postman definitions into reviewable Java REST Assured tests for JUnit 5 or TestNG. You can review the plan, export a Maven project and run it against a test API. The generator runs locally on Windows.
-
-[Product guide](https://github.com/qa-automation-engineering/qa-testforge) · [Download 0.2.2](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) · [CI results](https://github.com/qa-automation-engineering/qa-testforge/actions/runs/48710582085)
-
-### API Guard — API access and reliability testing
-
-Shows how to test customer data isolation, API key lifecycle, concurrent rate limits and database outage recovery in a Spring Boot and PostgreSQL service. The case study documents the JUnit, OpenAPI and JMeter checks and their results.
-
-[Case study](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/README.md) · [Verification data](https://github.com/qa-automation-engineering/Portfolio/blob/main/projects/api-guard/verification.json)
-
-## Article and interactive demo
-
-My Habr article examines how waiting for a connection affects API latency. The LoadTrace QA demo lets you compare two recorded k6 runs and inspect individual requests in a selected second.
-
-[Read the article in Russian](https://habr.com/ru/articles/1118598/) · [Open the demo](https://qa-automation-engineering.github.io/loadtrace-qa/)
-
-## Open source
-
-**TestNG · Two merged contributions.** Fixed CLI test selection across XML export and reload ([#3699](https://github.com/testng-team/testng/pull/3699)) and added reproducible performance benchmarks for up to 100,000 test invocations ([#3698](https://github.com/testng-team/testng/pull/3698)).
+[Habr: diagnosing API connection-pool contention](https://habr.com/ru/articles/1118598/) · [LoadTrace interactive demo](https://qa-automation-engineering.github.io/loadtrace-qa/)
