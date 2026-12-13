@@ -31,8 +31,6 @@ Two contributions merged into **TestNG**:
 - [#3699](https://github.com/testng-team/testng/pull/3699): preserve CLI test selection when suites are exported to XML and reloaded.
 - [#3698](https://github.com/testng-team/testng/pull/3698): reproducible performance benchmarks for up to 100,000 test invocations.
 
-## Engineering case studies
-
-[API access and recovery testing · WebFlux circuit-breaker behavior](https://github.com/qa-automation-engineering/Portfolio)
+## Publication and demo
 
 [Habr: diagnosing API connection-pool contention](https://habr.com/ru/articles/1118598/) · [LoadTrace interactive demo](https://qa-automation-engineering.github.io/loadtrace-qa/)
