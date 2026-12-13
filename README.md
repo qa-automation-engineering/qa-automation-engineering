@@ -33,6 +33,8 @@ Two contributions merged into **TestNG**:
 
 **REST Assured — submitted for review:** [#2093](https://github.com/rest-assured/rest-assured/pull/2093) fixes cookie and session loss across HTTP redirect chains in `CookieFilter` and `SessionFilter`, including form authentication.
 
+**WireMock — submitted for review:** [#3723](https://github.com/wiremock/wiremock/pull/3723) preserves the original request URL in recording metadata for custom mapping storage, with regression tests and [companion documentation](https://github.com/wiremock/wiremock.org/pull/434).
+
 ## Publication and demo
 
 [Habr: diagnosing API connection-pool contention](https://habr.com/ru/articles/1118598/) · [LoadTrace interactive demo](https://qa-automation-engineering.github.io/loadtrace-qa/)
