@@ -6,6 +6,10 @@
 
 [English](README.md) · [Портфолио](https://github.com/qa-automation-engineering/Portfolio/blob/main/README_RU.md) · [HeadHunter](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Хабр Карьера](https://career.habr.com/maksb777)
 
+## Вклад в открытый код
+
+**TestNG · Два принятых изменения.** Исправил сохранение выбора тестов при экспорте и повторной загрузке XML ([#3699](https://github.com/testng-team/testng/pull/3699)) и добавил воспроизводимые замеры производительности на нагрузке до 100 000 вызовов тестов ([#3698](https://github.com/testng-team/testng/pull/3698)).
+
 ## Проекты
 
 ### ReleaseGate — проверка бэкенда перед релизом
