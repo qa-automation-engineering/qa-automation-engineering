@@ -22,18 +22,16 @@
 | **[QA TestForge](https://github.com/qa-automation-engineering/qa-testforge)** | Генерирует Java-тесты REST Assured для JUnit 5 или TestNG по описаниям OpenAPI и Postman. |
 | **[LoadTrace QA](https://github.com/qa-automation-engineering/loadtrace-qa)** | Запускает нагрузку через k6, сравнивает задержки и ошибки API, формирует интерактивные диагностические отчёты. |
 
-В репозитории каждого проекта находятся описание возможностей, инструкции запуска и результаты проверок.
-
 ## Вклад в открытый код
 
-Два изменения приняты в **TestNG**:
-
-- [#3699](https://github.com/testng-team/testng/pull/3699): сохранение CLI-фильтров выбора тестов при экспорте и повторной загрузке XML-набора.
-- [#3698](https://github.com/testng-team/testng/pull/3698): воспроизводимые измерения производительности на нагрузке до 100 000 вызовов тестов.
-
-**REST Assured — исправление отправлено на рассмотрение:** [#2093](https://github.com/rest-assured/rest-assured/pull/2093) — устранение потери cookies и состояния сессии при цепочках HTTP-редиректов в `CookieFilter` и `SessionFilter`, включая аутентификацию через форму.
-
-**WireMock — исправление отправлено на рассмотрение:** [#3723](https://github.com/wiremock/wiremock/pull/3723) — сохранение исходного URL запроса в метаданных записи для пользовательских хранилищ маппингов, с регрессионными тестами и [документацией](https://github.com/wiremock/wiremock.org/pull/434).
+| Проект | Изменение | Статус |
+| --- | --- | --- |
+| TestNG | [#3699](https://github.com/testng-team/testng/pull/3699): сохранение CLI-фильтров выбора тестов при экспорте и повторной загрузке XML. | Принято |
+| TestNG | [#3698](https://github.com/testng-team/testng/pull/3698): воспроизводимые измерения производительности до 100 000 вызовов тестов. | Принято |
+| REST Assured | [#2093](https://github.com/rest-assured/rest-assured/pull/2093): сохранение cookies и сессий при цепочках HTTP-редиректов. | На рассмотрении |
+| WireMock | [#3723](https://github.com/wiremock/wiremock/pull/3723): сохранение исходного URL в метаданных записи для пользовательских хранилищ маппингов. | На рассмотрении |
+| Spring Vault | [#1131](https://github.com/spring-projects/spring-vault/pull/1131): использование настроенного Jackson mapper при типизированном чтении KV через VaultClient. | На рассмотрении |
+| R2DBC PostgreSQL | [#773](https://github.com/pgjdbc/r2dbc-postgresql/pull/773): регистрация enum с указанием схемы PostgreSQL, включая массивы. | На рассмотрении |
 
 ## Публикация и демо
 
